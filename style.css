@@ -1,0 +1,60 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: #f8f9fa;
+}
+
+header h1 {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+footer {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Tarjeta personalizada */
+.custom-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #1e1e1e;
+    color: #fff;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Imagen de tarjeta */
+.custom-card img {
+    border-bottom: 3px solid #00ff99;
+}
+
+/* Animación al pasar el mouse */
+.custom-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Título con efecto */
+.custom-card .card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #00ff99;
+}
+
+/* Texto de la tarjeta */
+.custom-card .card-text {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.custom-card {
+    animation: fadeIn 0.8s ease forwards;
+}
+
